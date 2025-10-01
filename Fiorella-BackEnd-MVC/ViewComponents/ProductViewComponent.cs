@@ -18,7 +18,7 @@ namespace Fiorella_BackEnd_MVC.ViewComponents
         }
         public async Task<IViewComponentResult> InvokeAsync()
         {
-            IEnumerable<CategoryUIVM> categories = await _categoryService.GetAllAsync();
+            IEnumerable<CategoryUIVM> categories = await _categoryService.GetAllUIAsync();
             IEnumerable<ProductUIVM> products = await _productService.GetAllAsync();
            
             ProductVCVM response = new()

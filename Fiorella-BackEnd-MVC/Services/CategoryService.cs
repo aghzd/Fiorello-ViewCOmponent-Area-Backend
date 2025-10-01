@@ -12,7 +12,17 @@ namespace Fiorella_BackEnd_MVC.Services
         {
             _context = context;
         }
-        public async Task<IEnumerable<CategoryUIVM>> GetAllAsync()
+
+        public async Task<IEnumerable<CategoryVM>> GetAllAsync()
+        {
+            return await _context.Categories.OrderByDescending(m=>m.Id).Select(c => new CategoryVM
+            {
+                Id = c.Id,
+                Name = c.Name
+            }).ToListAsync();
+        }
+
+        public async Task<IEnumerable<CategoryUIVM>> GetAllUIAsync()
         {
             return await _context.Categories.Select(c => new CategoryUIVM
             {

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Fiorella-BackEnd-MVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b175989fc335030a7ab3c00b95d00f593204ec12")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+79549fd9f31faa39666178c68da1f1e014b7423f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Fiorella-BackEnd-MVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Fiorella-BackEnd-MVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
