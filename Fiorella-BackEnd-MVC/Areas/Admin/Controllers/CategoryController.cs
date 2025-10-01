@@ -3,6 +3,7 @@ using Fiorella_BackEnd_MVC.Models;
 using Fiorella_BackEnd_MVC.Services.Interfaces;
 using Fiorella_BackEnd_MVC.ViewModels.Category;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace Fiorella_BackEnd_MVC.Areas.Admin.Controllers
 {
@@ -51,6 +52,16 @@ namespace Fiorella_BackEnd_MVC.Areas.Admin.Controllers
             _context.Categories.Remove(category);
             await _context.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
+        }
+       
+        public async Task<IActionResult> Detail(int id)
+        {
+            var category = await _context.Categories.FindAsync(id);
+            var model = new CategoryVM
+            {
+                Name = category.Name
+            };
+            return View(category);
         }
     }   
 }
