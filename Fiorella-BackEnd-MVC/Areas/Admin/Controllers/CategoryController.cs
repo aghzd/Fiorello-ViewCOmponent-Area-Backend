@@ -11,11 +11,9 @@ namespace Fiorella_BackEnd_MVC.Areas.Admin.Controllers
     public class CategoryController : Controller
     {
         private readonly ICategoryService _categoryService;
-        private readonly AppDbContext _context;
-        public CategoryController(ICategoryService categoryService, AppDbContext context)
+        public CategoryController(ICategoryService categoryService)
         {
             _categoryService = categoryService;
-            _context = context;
         }
 
         public async Task<IActionResult> Index()
@@ -35,27 +33,22 @@ namespace Fiorella_BackEnd_MVC.Areas.Admin.Controllers
             if (!ModelState.IsValid)
                 return View();
 
+            await _categoryService.CreateAsync(request);
 
-            await _context.Categories.AddAsync(new Category
-            {
-                Name = request.Name
-            });
-            await _context.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
         }
 
         [HttpPost]
         public async Task<IActionResult> Delete(int id)
         {
-            var category = await _context.Categories.FindAsync(id);
-            _context.Categories.Remove(category);
-            await _context.SaveChangesAsync();
+            var category = await _categoryService.GetByIdAsync(id); 
+            _categoryService.DeleteAsync(category); 
             return Ok();
         }
         [HttpGet]
         public async Task<IActionResult> Detail(int id)
         {
-            var category = await _context.Categories.FindAsync(id);
+            var category = await _categoryService.GetByIdAsync(id);
             if (category == null) return NotFound();
             var model = new CategoryVM
             {
@@ -66,7 +59,7 @@ namespace Fiorella_BackEnd_MVC.Areas.Admin.Controllers
         [HttpGet]
         public async Task<IActionResult> Edit(int id)
         {
-           var category = await _context.Categories.FindAsync(id);
+           var category = await _categoryService.GetByIdAsync(id);
             if (category == null) return NotFound();
             var model = new CategoryEditVM
             {
@@ -79,10 +72,9 @@ namespace Fiorella_BackEnd_MVC.Areas.Admin.Controllers
         public async Task<IActionResult> Edit(int id, CategoryEditVM request)
         {
             if (!ModelState.IsValid) return View();
-            var category = await _context.Categories.FindAsync(id);
+            var category = await _categoryService.GetByIdAsync(id);
             if (category == null) return NotFound();
-            category.Name = request.Name;
-            await _context.SaveChangesAsync();
+           await _categoryService.EditAsync(category, request);
             return RedirectToAction(nameof(Index));
         }
     }
