@@ -19,9 +19,7 @@
                         <td>
                             <a class="btn btn-dark" asp-action="Detail" asp-route-id="@item.Id">Detail</a>
                             <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-primary">Edit</a>
-                            <form method="post" asp-action="Delete" asp-route-id="@item.Id" class="d-inline">
-                                <button class="btn btn-danger" type="submit">Delete</button>
-                            </form>
+                            <button data-id="@item.Id" class="btn btn-danger delete-btn">Delete</button>
                         </td>
                     </tr>
                 }

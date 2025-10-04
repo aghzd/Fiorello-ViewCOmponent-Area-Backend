@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "tx6lSVZezarl+ZWX0xR0wnzj7lelgmRtqgoCHx8A23w=",
+  "Hash": "pFQ4B8HH/fIaDhIwfrWAvVCBXgjI5slUpeNzePRr2TA=",
   "Source": "Fiorella-BackEnd-MVC",
   "BasePath": "_content/Fiorella-BackEnd-MVC",
   "Mode": "Default",
@@ -4423,6 +4423,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\Admin\\assets\\images\\sprites\\yellow.png"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\Admin\\assets\\js\\admin-main.js",
+      "SourceId": "Fiorella-BackEnd-MVC",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\",
+      "BasePath": "_content/Fiorella-BackEnd-MVC",
+      "RelativePath": "Admin/assets/js/admin-main.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Admin\\assets\\js\\admin-main.js"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\Admin\\assets\\js\\chart.js",

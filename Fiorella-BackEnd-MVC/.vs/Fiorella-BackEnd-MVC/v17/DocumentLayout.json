@@ -3,20 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\fiorella-backend-mvc\\fiorella-backend-mvc\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|solutionrelative:areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\fiorella-backend-mvc\\fiorella-backend-mvc\\areas\\admin\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|solutionrelative:areas\\admin\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\fiorella-backend-mvc\\fiorella-backend-mvc\\viewmodels\\category\\categoryeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|solutionrelative:viewmodels\\category\\categoryeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\fiorella-backend-mvc\\fiorella-backend-mvc\\wwwroot\\admin\\assets\\js\\admin-main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|solutionrelative:wwwroot\\admin\\assets\\js\\admin-main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\fiorella-backend-mvc\\fiorella-backend-mvc\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|solutionrelative:areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\fiorella-backend-mvc\\fiorella-backend-mvc\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B151904-F127-4405-A221-D4528C1CF139}|Fiorella-BackEnd-MVC.csproj|solutionrelative:areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,21 +22,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\Areas\\Admin\\Views\\Category\\Index.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Category\\Index.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\Areas\\Admin\\Views\\Category\\Index.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Category\\Index.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T14:38:29.81Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
@@ -51,39 +34,39 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "admin-main.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\Admin\\assets\\js\\admin-main.js",
+              "RelativeDocumentMoniker": "wwwroot\\Admin\\assets\\js\\admin-main.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\Admin\\assets\\js\\admin-main.js",
+              "RelativeToolTip": "wwwroot\\Admin\\assets\\js\\admin-main.js",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-04T15:03:17.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Category\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
-              "RelativeToolTip": "Areas\\Admin\\Views\\Category\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-04T14:36:23.73Z",
+              "WhenOpened": "2025-10-04T14:38:29.81Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "CategoryEditVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\ViewModels\\Category\\CategoryEditVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\Category\\CategoryEditVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\ViewModels\\Category\\CategoryEditVM.cs",
-              "RelativeToolTip": "ViewModels\\Category\\CategoryEditVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T08:36:41.808Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "CategoryController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\Areas\\Admin\\Controllers\\CategoryController.cs",
               "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\CategoryController.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\Areas\\Admin\\Controllers\\CategoryController.cs",
               "RelativeToolTip": "Areas\\Admin\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAswFcAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDQAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-04T08:28:32.718Z",
               "EditorCaption": ""

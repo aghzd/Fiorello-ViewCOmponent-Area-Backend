@@ -925,6 +925,10 @@
       "PackagePath": "staticwebassets\\Admin\\assets\\images\\sprites\\yellow.png"
     },
     {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\Admin\\assets\\js\\admin-main.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\admin-main.js"
+    },
+    {
       "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\Admin\\assets\\js\\chart.js",
       "PackagePath": "staticwebassets\\Admin\\assets\\js\\chart.js"
     },
