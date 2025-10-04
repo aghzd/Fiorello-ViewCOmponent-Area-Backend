@@ -32,13 +32,13 @@ namespace Fiorella_BackEnd_MVC.Areas.Admin.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create(CategoryCreateVM request)
         {
-            if(!ModelState.IsValid)
+            if (!ModelState.IsValid)
                 return View();
 
 
             await _context.Categories.AddAsync(new Category
             {
-                Name=request.Name
+                Name = request.Name
             });
             await _context.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
@@ -53,15 +53,38 @@ namespace Fiorella_BackEnd_MVC.Areas.Admin.Controllers
             await _context.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
         }
-       
+        [HttpGet]
         public async Task<IActionResult> Detail(int id)
         {
             var category = await _context.Categories.FindAsync(id);
+            if (category == null) return NotFound();
             var model = new CategoryVM
             {
                 Name = category.Name
             };
             return View(category);
         }
-    }   
+        [HttpGet]
+        public async Task<IActionResult> Edit(int id)
+        {
+           var category = await _context.Categories.FindAsync(id);
+            if (category == null) return NotFound();
+            var model = new CategoryEditVM
+            {
+                Name = category.Name
+            };
+            return View(model);
+        }
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Edit(int id, CategoryEditVM request)
+        {
+            if (!ModelState.IsValid) return View();
+            var category = await _context.Categories.FindAsync(id);
+            if (category == null) return NotFound();
+            category.Name = request.Name;
+            await _context.SaveChangesAsync();
+            return RedirectToAction(nameof(Index));
+        }
+    }
 }
