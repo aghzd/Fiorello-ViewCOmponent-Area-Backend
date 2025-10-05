@@ -1361,6 +1361,22 @@
       "PackagePath": "staticwebassets\\css\\style.css.map"
     },
     {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\img\\2aa954e6-815a-45f3-a283-6ff7c6560913_WhatsApp Image 2025-01-06 at 16.21.02.jpeg",
+      "PackagePath": "staticwebassets\\img\\2aa954e6-815a-45f3-a283-6ff7c6560913_WhatsApp Image 2025-01-06 at 16.21.02.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\img\\2fb9f051-ea0c-4df9-be0d-64112d32b370_RestaurantTaskDbDesigner.png",
+      "PackagePath": "staticwebassets\\img\\2fb9f051-ea0c-4df9-be0d-64112d32b370_RestaurantTaskDbDesigner.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\img\\a8bd1778-4b4d-47fd-820e-1c5c5cdd7226_RestaurantTaskDbDesigner.png",
+      "PackagePath": "staticwebassets\\img\\a8bd1778-4b4d-47fd-820e-1c5c5cdd7226_RestaurantTaskDbDesigner.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\img\\af6a4fa1-9dc6-4391-afb7-9945b0ebaa79_RestaurantTaskDbDesigner.png",
+      "PackagePath": "staticwebassets\\img\\af6a4fa1-9dc6-4391-afb7-9945b0ebaa79_RestaurantTaskDbDesigner.png"
+    },
+    {
       "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Fiorella-BackEnd-MVC\\Fiorella-BackEnd-MVC\\wwwroot\\img\\blog-feature-img-1.jpg",
       "PackagePath": "staticwebassets\\img\\blog-feature-img-1.jpg"
     },
